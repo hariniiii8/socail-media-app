@@ -7,7 +7,6 @@ public class SocialProfile {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
-    @OneToOne
-    @JoinColumn(name = "SocialUserColumn")
+    @OneToOne(mappedBy = "socialProfile")
     private SocialUser socialUser;
 }
